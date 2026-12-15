@@ -6,6 +6,22 @@
 
 ---
 
+## 〇、作业提交物清单
+
+对照课件《Final Project：课程大作业》第 22 页「作业提交内容」逐项对应：
+
+| 课件要求 | 本作业对应内容 | 位置 |
+|---|---|---|
+| 详细项目汇报（背景、故事、截图、分工、感想） | 实验报告：含项目背景与故事、实验目的、环境、实现思路、实验步骤与结果（含截图）、问题与解决、成员分工、成员感想 | 与工程同级的 `计算机图形学实验报告.docx` |
+| 使用说明 | 本文档第二、三节：启动方式、完整按键表、四波玩法与解锁流程 | 本 README |
+| 视频（展示项目内容，可配音讲解） | 录屏演示：街区漫游 → 四波战斗 → Boss → 商店/魔法楼/天赋室 → 角色面板与存档 | 与工程同级的 `霓虹街口_3D漫游.mp4` |
+| 项目核心代码仓库 | Gitee 仓库（`git@…`），已收录 Assets / Packages / ProjectSettings / Reports，忽略 Library 等生成目录 | 见仓库地址（由组长填写） |
+| 参考 demo projects | 见文末「十一、参考项目与致谢」 | 本 README |
+
+> 组队 2 人：张旭东（202400130258）、李子硕（202400130108），分工与个人感想见实验报告。
+
+---
+
 ## 一、运行环境与启动
 
 | 项目 | 说明 |
@@ -291,3 +307,23 @@ AnimeActionDemo/
 | 前戳速度与前后间隔 | `PlayerCombat` 的 `HeavyDuration`（0.80）、`HeavyHitStart`（0.34）、`HeavyRecoverInterval`（0.28） |
 | 卡通明暗分层、描边宽度、边缘光 | 材质面板 `_RampThreshold` / `_OutlineWidth` / `_RimIntensity` |
 | 反射清晰度 | `PlanarReflection.resolutionScale`（不要改 `updateInterval`，隔帧更新会闪） |
+
+---
+
+## 十一、参考项目与致谢
+
+**课程与 demo 项目参考**（选题形式与展示方式参照课程历年 Projects 索引页，均为思路参考，本工程未复用其中任何代码或资源）：
+
+- 中国科学技术大学《计算机图形学》课程 Projects 索引：<http://staff.ustc.edu.cn/~lgliu/Courses/ComputerGraphics_2025_spring-summer/Projects/index.html>
+- 同系列 2024 年 Projects 索引：<http://staff.ustc.edu.cn/~lgliu/Courses/ComputerGraphics_2024_spring-summer/Projects/index.html>
+
+**技术参考**
+
+- Unity 官方文档：Surface Shader 自定义光照（`INTERNAL_DATA` 与 `WorldNormalVector`）、`CommandBuffer`、`ProfilerRecorder`、`CharacterController`；
+- Krzysztof Narkowicz, *ACES Filmic Tone Mapping Curve*, 2015 —— 后处理中的 ACES 拟合曲线；
+- 逆壳（inverted hull）描边：常见 NPR 描边做法，通过 `Cull Front` + 顶点沿法线外扩实现；
+- 半兰伯特 + 阈值分层的卡通光照：`dot(N, L) * 0.5 + 0.5` 后接 `smoothstep`。
+
+**资源说明**
+
+- 工程内所有模型、材质、贴图、法线、粒子、动画、UI、音乐与音效均由 C# 代码程序化生成，**不含任何第三方美术或音频资源**，因此不涉及素材授权问题。
