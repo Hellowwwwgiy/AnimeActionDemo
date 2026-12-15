@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f2087194a6eb604a8ab26484d8fc07b, type: 3}
+  m_Name: AttackConfig
+  m_EditorClassIdentifier: 
+  steps:
+  - name: "\u4E00\u6BB5\xB7\u6A2A\u65A9"
+    damage: 10
+    duration: 0.36
+    hitStart: 0.1
+    comboWindowStart: 0.16
+    comboWindowEnd: 0.4
+    lungeDistance: 1.2
+    hitRadius: 1.1
+  - name: "\u4E8C\u6BB5\xB7\u56DE\u65A9"
+    damage: 14
+    duration: 0.4
+    hitStart: 0.12
+    comboWindowStart: 0.16
+    comboWindowEnd: 0.44
+    lungeDistance: 1
+    hitRadius: 1.1
+  - name: "\u4E09\u6BB5\xB7\u7EC8\u7ED3\u65A9"
+    damage: 22
+    duration: 0.55
+    hitStart: 0.18
+    comboWindowStart: 0.2
+    comboWindowEnd: 0.6
+    lungeDistance: 1.8
+    hitRadius: 1.4
